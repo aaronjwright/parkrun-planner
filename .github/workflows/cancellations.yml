@@ -1,12 +1,12 @@
 name: Cancellations
-# Runs at UK time (Europe/London), all year round:
-#   Friday 18:00 and 21:00, Saturday 05:00, 06:00 and 07:00.
-# GitHub only schedules in UTC, so each slot is listed for both GMT and BST,
-# and the first step skips the run unless the UK clock shows one of those hours.
+# Checks cancellations four times between Friday evening and Saturday morning, UK time.
+# GitHub only schedules in UTC and often starts scheduled runs late (sometimes by hours),
+# so the slots are spread out and the first step only checks that the run falls in the
+# Friday 17:00 to Saturday 09:59 UK window, rather than at an exact hour.
 on:
   schedule:
-    - cron: "0 17,18,20,21 * * 5"
-    - cron: "0 4,5,6,7 * * 6"
+    - cron: "0 17,20 * * 5"
+    - cron: "0 4,6 * * 6"
   workflow_dispatch:
   push:
     paths: ['tools/update_cancellations.py', '.github/workflows/cancellations.yml']
@@ -20,12 +20,13 @@ jobs:
       - name: Check UK time
         id: uk
         run: |
-          slot="$(TZ=Europe/London date +%u-%H)"
           echo "UK time: $(TZ=Europe/London date '+%a %d %b %H:%M %Z')"
-          case "$slot" in
-            5-18|5-21|6-05|6-06|6-07) echo "go=yes" >> "$GITHUB_OUTPUT" ;;
-            *) if [ "${{ github.event_name }}" = "schedule" ]; then echo "go=no" >> "$GITHUB_OUTPUT"; echo "Not a UK-time slot, skipping"; else echo "go=yes" >> "$GITHUB_OUTPUT"; fi ;;
-          esac
+          day=$(TZ=Europe/London date +%u); hour=$(TZ=Europe/London date +%H)
+          if [ "${{ github.event_name }}" != "schedule" ] || { [ "$day" = 5 ] && [ "$hour" -ge 17 ]; } || { [ "$day" = 6 ] && [ "$hour" -lt 10 ]; }; then
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=no" >> "$GITHUB_OUTPUT"; echo "Outside the Friday evening to Saturday morning window, skipping"
+          fi
       - uses: actions/checkout@v4
         if: steps.uk.outputs.go == 'yes'
       - name: Refresh cancellations

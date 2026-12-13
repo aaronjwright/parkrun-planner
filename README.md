@@ -9,7 +9,7 @@ The Google Maps key is never stored in this repo. It's entered once on the phone
 
 ## Cancellations
 
-- `.github/workflows/cancellations.yml` runs `tools/update_cancellations.py` on Friday at 18:00 and 21:00 and Saturday at 05:00, 06:00 and 07:00, UK time all year round. It reads the static cancellations feed used by parkrun's own app (an Azure blob, not parkrun's web servers; suggested by Alex at Parkrace, not an approved route), keeps UK 5k events for every upcoming Saturday plus 25 Dec and 1 Jan, and writes `cancellations.json`.
+- `.github/workflows/cancellations.yml` runs `tools/update_cancellations.py` four times between Friday evening and Saturday morning, UK time (GitHub often starts scheduled runs late, so the job accepts any start between Friday 17:00 and Saturday 09:59 UK time). It reads the static cancellations feed used by parkrun's own app (an Azure blob, not parkrun's web servers; suggested by Alex at Parkrace, not an approved route), keeps UK 5k events for every upcoming Saturday plus 25 Dec and 1 Jan, and writes `cancellations.json`.
 - Event numbers are matched to names using parkrun's events list; the last good copy is kept in `tools/uk_events.json`.
 
 ## Google usage limits
