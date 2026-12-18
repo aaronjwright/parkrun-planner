@@ -1,8 +1,16 @@
 {
- "checked": "2026-12-13T13:57:26Z",
+ "checked": "2026-12-18T20:55:09Z",
  "source": "parkrun app cancellations feed",
  "dates": {
   "2026-12-19": [
+   {
+    "name": "Barnstaple",
+    "reason": "Course unsafe or blocked"
+   },
+   {
+    "name": "Bolberry Down",
+    "reason": "Weather"
+   },
    {
     "name": "Carrickfergus",
     "reason": "Venue unavailable"
@@ -16,12 +24,28 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Groe",
+    "reason": "Venue unavailable"
+   },
+   {
     "name": "Hereford",
     "reason": "Venue unavailable"
    },
    {
     "name": "Llanerchaeron",
     "reason": "Venue unavailable"
+   },
+   {
+    "name": "Nant y Pandy",
+    "reason": "Weather"
+   },
+   {
+    "name": "Oaklands",
+    "reason": "Course unsafe or blocked"
+   },
+   {
+    "name": "Victoria Park, Newbury",
+    "reason": "Course unsafe or blocked"
    }
   ],
   "2026-12-25": [
@@ -31,6 +55,10 @@
    },
    {
     "name": "Abbot’s Wood",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Aberbeeg",
     "reason": "Not holding a special event"
    },
    {
@@ -54,6 +82,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Alness",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Alton Water",
     "reason": "Not holding a special event"
    },
@@ -62,7 +94,15 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Ancholme Valley Way",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Antrim",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Armagh",
     "reason": "Not holding a special event"
    },
    {
@@ -98,6 +138,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Battersea",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Battlestead Croft",
     "reason": "Not holding a special event"
    },
@@ -118,11 +162,19 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Bedgebury Pinetum",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Bedworth",
     "reason": "Not holding a special event"
    },
    {
     "name": "Beecraigs Country Park",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Belfast Victoria",
     "reason": "Not holding a special event"
    },
    {
@@ -147,6 +199,10 @@
    },
    {
     "name": "Beverley Westwood",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Birchall Playing Fields",
     "reason": "Not holding a special event"
    },
    {
@@ -178,7 +234,19 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Bolberry Down",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Bournemouth",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Bower Park",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Bowling Park",
     "reason": "Not holding a special event"
    },
    {
@@ -199,6 +267,10 @@
    },
    {
     "name": "Brentwood",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Bressay",
     "reason": "Not holding a special event"
    },
    {
@@ -254,6 +326,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Burgess",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Burnage",
     "reason": "Not holding a special event"
    },
@@ -271,6 +347,10 @@
    },
    {
     "name": "Canterbury",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Carlingwark Loch",
     "reason": "Not holding a special event"
    },
    {
@@ -338,6 +418,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Clacton Seafront",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Clare Castle",
     "reason": "Not holding a special event"
    },
@@ -351,6 +435,10 @@
    },
    {
     "name": "Clevedon Salthouse Fields",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Clifton",
     "reason": "Not holding a special event"
    },
    {
@@ -378,6 +466,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Colin Glen",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Colney Lane",
     "reason": "Not holding a special event"
    },
@@ -387,6 +479,10 @@
    },
    {
     "name": "Conwy",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Coronation Park",
     "reason": "Not holding a special event"
    },
    {
@@ -418,6 +514,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Cross Flatts",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Croxteth Hall",
     "reason": "Not holding a special event"
    },
@@ -435,6 +535,10 @@
    },
    {
     "name": "Cyclopark",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Dalkeith Country Park",
     "reason": "Not holding a special event"
    },
    {
@@ -478,11 +582,23 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Drumlanrig Castle",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Dudley",
     "reason": "Not holding a special event"
    },
    {
     "name": "Dunfermline",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Dungannon Park",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Dunleath Playing Fields",
     "reason": "Not holding a special event"
    },
    {
@@ -534,7 +650,15 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Erddig",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Exmouth",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Falls",
     "reason": "Not holding a special event"
    },
    {
@@ -610,6 +734,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Frickley Country",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Fulbourn Hospital",
     "reason": "Not holding a special event"
    },
@@ -619,6 +747,10 @@
    },
    {
     "name": "Ganger Farm",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Garvagh Forest",
     "reason": "Not holding a special event"
    },
    {
@@ -638,6 +770,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Gloucester North",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Gorleston Cliffs",
     "reason": "Not holding a special event"
    },
@@ -647,6 +783,10 @@
    },
    {
     "name": "Graves",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Great Dunmow",
     "reason": "Not holding a special event"
    },
    {
@@ -678,6 +818,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Hackworth",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Hadleigh",
     "reason": "Not holding a special event"
    },
@@ -691,6 +835,10 @@
    },
    {
     "name": "Haldon Forest",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Hampstead Heath",
     "reason": "Not holding a special event"
    },
    {
@@ -750,6 +898,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Highcliffe Beach",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Hillsborough",
     "reason": "Not holding a special event"
    },
@@ -771,6 +923,10 @@
    },
    {
     "name": "Holme Pierrepont",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Holy Cross College",
     "reason": "Not holding a special event"
    },
    {
@@ -854,6 +1010,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "King George V Playing Field",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Kingdom",
     "reason": "Not holding a special event"
    },
@@ -894,6 +1054,18 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Lanhydrock",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Larne",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Leavesden Country",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Leicester Victoria",
     "reason": "Not holding a special event"
    },
@@ -911,6 +1083,10 @@
    },
    {
     "name": "Limavady",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Limepark Playing Fields",
     "reason": "Not holding a special event"
    },
    {
@@ -943,6 +1119,10 @@
    },
    {
     "name": "Lochore Meadows",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Lost Shore Surf Resort",
     "reason": "Not holding a special event"
    },
    {
@@ -986,6 +1166,14 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Mansfield",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "March",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Marine Parade",
     "reason": "Not holding a special event"
    },
@@ -1003,6 +1191,10 @@
    },
    {
     "name": "Marshall Drive",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Maryport Prom",
     "reason": "Not holding a special event"
    },
    {
@@ -1026,11 +1218,19 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Mile End",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Millennium Country",
     "reason": "Not holding a special event"
    },
    {
     "name": "Millhouses",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Millom",
     "reason": "Not holding a special event"
    },
    {
@@ -1062,6 +1262,14 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Mount Edgcumbe",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Mount Stuart",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Muncaster Castle",
     "reason": "Not holding a special event"
    },
@@ -1082,6 +1290,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Newent",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Newtown",
     "reason": "Not holding a special event"
    },
@@ -1091,6 +1303,10 @@
    },
    {
     "name": "Normanby Hall",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "North Farm",
     "reason": "Not holding a special event"
    },
    {
@@ -1130,6 +1346,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Omagh",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Orangefield",
     "reason": "Not holding a special event"
    },
@@ -1150,6 +1370,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Paisley Park",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Palacerigg Country",
     "reason": "Not holding a special event"
    },
@@ -1167,6 +1391,10 @@
    },
    {
     "name": "Peel",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Pegwell Bay",
     "reason": "Not holding a special event"
    },
    {
@@ -1194,6 +1422,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Penryn Campus",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Perry Hall",
     "reason": "Not holding a special event"
    },
@@ -1210,11 +1442,19 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Plantation Forest",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Plean",
     "reason": "Not holding a special event"
    },
    {
     "name": "Pocket",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Pomeroy Forest",
     "reason": "Not holding a special event"
    },
    {
@@ -1250,11 +1490,23 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Queensway",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Queenswood Country Park",
     "reason": "Not holding a special event"
    },
    {
     "name": "Queen’s, Belfast",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Queen’s, Glasgow",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Quince Honey Farm",
     "reason": "Not holding a special event"
    },
    {
@@ -1282,6 +1534,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Ross-on-Wye",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Rostrevor",
     "reason": "Not holding a special event"
    },
@@ -1299,6 +1555,10 @@
    },
    {
     "name": "Rotherham",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Ruchill",
     "reason": "Not holding a special event"
    },
    {
@@ -1331,6 +1591,10 @@
    },
    {
     "name": "Sandy Water",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Sence Valley Forest Park",
     "reason": "Not holding a special event"
    },
    {
@@ -1374,6 +1638,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Silloth Promenade",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Simmons Park",
     "reason": "Not holding a special event"
    },
@@ -1387,6 +1655,10 @@
    },
    {
     "name": "Sixmilewater",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Sizewell",
     "reason": "Not holding a special event"
    },
    {
@@ -1415,6 +1687,10 @@
    },
    {
     "name": "South Oxhey",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Southall",
     "reason": "Not holding a special event"
    },
    {
@@ -1454,6 +1730,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Stannington Park",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Stewart",
     "reason": "Not holding a special event"
    },
@@ -1471,6 +1751,10 @@
    },
    {
     "name": "Strathclyde",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Street",
     "reason": "Not holding a special event"
    },
    {
@@ -1522,6 +1806,14 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "The Leas",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "The Lost Gardens of Heligan",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "The Old Showfield",
     "reason": "Not holding a special event"
    },
@@ -1539,6 +1831,10 @@
    },
    {
     "name": "Thorney Bay Beach",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Thornham Walks",
     "reason": "Not holding a special event"
    },
    {
@@ -1618,6 +1914,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Valentines",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Vermuyden Way",
     "reason": "Not holding a special event"
    },
@@ -1643,6 +1943,10 @@
    },
    {
     "name": "Walthamstow",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Watergrove",
     "reason": "Not holding a special event"
    },
    {
@@ -1678,6 +1982,14 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Whitegate Way, Winsford",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Whitekirk Hill",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Wilton Lodge Park",
     "reason": "Not holding a special event"
    },
@@ -1695,6 +2007,10 @@
    },
    {
     "name": "Wisbech",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Withernsea Promenade",
     "reason": "Not holding a special event"
    },
    {
@@ -1723,6 +2039,10 @@
    },
    {
     "name": "Worden",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Workington",
     "reason": "Not holding a special event"
    },
    {
@@ -1792,6 +2112,10 @@
     "reason": "Shortage of volunteers"
    },
    {
+    "name": "Bressay",
+    "reason": "Venue unavailable"
+   },
+   {
     "name": "Broadwater",
     "reason": "Shortage of volunteers"
    },
@@ -1800,12 +2124,20 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Burgess",
+    "reason": "Shortage of volunteers"
+   },
+   {
     "name": "Burnage",
     "reason": "Shortage of volunteers"
    },
    {
     "name": "Carrickfergus",
     "reason": "Venue unavailable"
+   },
+   {
+    "name": "Cheadle Hulme",
+    "reason": "Shortage of volunteers"
    },
    {
     "name": "Chesterford Research Park",
@@ -1896,6 +2228,10 @@
     "reason": "Shortage of volunteers"
    },
    {
+    "name": "Greenwich Peninsula",
+    "reason": "Equipment unavailable"
+   },
+   {
     "name": "Hamsterley Forest",
     "reason": "Venue unavailable"
    },
@@ -1921,6 +2257,10 @@
    },
    {
     "name": "Holme Pierrepont",
+    "reason": "Venue unavailable"
+   },
+   {
+    "name": "Holy Cross College",
     "reason": "Venue unavailable"
    },
    {
@@ -1968,6 +2308,10 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Lullingstone",
+    "reason": "Shortage of volunteers"
+   },
+   {
     "name": "Lytham Hall",
     "reason": "Venue unavailable"
    },
@@ -1994,6 +2338,10 @@
    {
     "name": "Mount Edgcumbe",
     "reason": "Equipment unavailable"
+   },
+   {
+    "name": "MUSA Cookstown",
+    "reason": "Venue unavailable"
    },
    {
     "name": "Newent",
@@ -2026,6 +2374,10 @@
    {
     "name": "Penrhyn",
     "reason": "Venue unavailable"
+   },
+   {
+    "name": "Pomeroy Forest",
+    "reason": "Shortage of volunteers"
    },
    {
     "name": "Portsmouth Lakeside",
@@ -2068,6 +2420,10 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Silloth Promenade",
+    "reason": "Shortage of volunteers"
+   },
+   {
     "name": "Somerdale Pavilion",
     "reason": "Shortage of volunteers"
    },
@@ -2100,6 +2456,10 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Vale Park, Burslem",
+    "reason": "Shortage of volunteers"
+   },
+   {
     "name": "Vermuyden Way",
     "reason": "Venue unavailable"
    },
@@ -2120,11 +2480,19 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Wimpole Estate",
+    "reason": "Venue unavailable"
+   },
+   {
     "name": "Worden",
     "reason": "Venue unavailable"
    },
    {
     "name": "Workington",
+    "reason": "Venue unavailable"
+   },
+   {
+    "name": "Wormwood Scrubs",
     "reason": "Venue unavailable"
    },
    {
@@ -2143,6 +2511,10 @@
    },
    {
     "name": "Abbot’s Wood",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Aberbeeg",
     "reason": "Not holding a special event"
    },
    {
@@ -2166,11 +2538,23 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Alness",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Alvaston",
     "reason": "Not holding a special event"
    },
    {
+    "name": "Ancholme Valley Way",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Antrim",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Armagh",
     "reason": "Not holding a special event"
    },
    {
@@ -2206,6 +2590,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Battersea",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Battlestead Croft",
     "reason": "Not holding a special event"
    },
@@ -2222,7 +2610,15 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Beckton",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Bedfont Lakes",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Bedgebury Pinetum",
     "reason": "Not holding a special event"
    },
    {
@@ -2231,6 +2627,10 @@
    },
    {
     "name": "Beeston",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Belfast Victoria",
     "reason": "Not holding a special event"
    },
    {
@@ -2254,6 +2654,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Birchall Playing Fields",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Birkenhead",
     "reason": "Not holding a special event"
    },
@@ -2270,7 +2674,23 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Bolberry Down",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Bolton",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Boston",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Bower Park",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Bowling Park",
     "reason": "Not holding a special event"
    },
    {
@@ -2283,6 +2703,10 @@
    },
    {
     "name": "Bramshall Road",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Bressay",
     "reason": "Not holding a special event"
    },
    {
@@ -2334,6 +2758,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Brynaman",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Burnage",
     "reason": "Not holding a special event"
    },
@@ -2355,6 +2783,14 @@
    },
    {
     "name": "Cannock Chase",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Cape Pembroke Lighthouse",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Carlingwark Loch",
     "reason": "Not holding a special event"
    },
    {
@@ -2430,6 +2866,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Clifton",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Clitheroe Castle",
     "reason": "Not holding a special event"
    },
@@ -2466,6 +2906,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Colin Glen",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Colney Lane",
     "reason": "Not holding a special event"
    },
@@ -2483,6 +2927,14 @@
    },
    {
     "name": "Conyngham Hall",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Corby",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Coronation Park",
     "reason": "Not holding a special event"
    },
    {
@@ -2522,6 +2974,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Dalkeith Country Park",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Dartford",
     "reason": "Not holding a special event"
    },
@@ -2558,11 +3014,23 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Drumlanrig Castle",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Drumpellier Country",
     "reason": "Not holding a special event"
    },
    {
     "name": "Dudley",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Dungannon Park",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Dunleath Playing Fields",
     "reason": "Not holding a special event"
    },
    {
@@ -2626,7 +3094,15 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Falls",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "FeldyRoo Fitness Trail",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Ferry Meadows",
     "reason": "Not holding a special event"
    },
    {
@@ -2682,6 +3158,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Frickley Country",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Fulbourn Hospital",
     "reason": "Not holding a special event"
    },
@@ -2698,6 +3178,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Garvagh Forest",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Gateshead",
     "reason": "Not holding a special event"
    },
@@ -2706,11 +3190,19 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Gloucester North",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Gnoll",
     "reason": "Not holding a special event"
    },
    {
     "name": "Grangemoor",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Great Dunmow",
     "reason": "Not holding a special event"
    },
    {
@@ -2746,6 +3238,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Hackworth",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Hadleigh",
     "reason": "Not holding a special event"
    },
@@ -2755,6 +3251,10 @@
    },
    {
     "name": "Halifax",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Hampstead Heath",
     "reason": "Not holding a special event"
    },
    {
@@ -2771,6 +3271,10 @@
    },
    {
     "name": "Harleston Magpies",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Harrogate",
     "reason": "Not holding a special event"
    },
    {
@@ -2815,6 +3319,10 @@
    },
    {
     "name": "Holme Pierrepont",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Holy Cross College",
     "reason": "Not holding a special event"
    },
    {
@@ -2874,6 +3382,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "King George V Playing Field",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Kingdom",
     "reason": "Not holding a special event"
    },
@@ -2898,11 +3410,27 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Lady Mary’s Walk",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Lancaster",
     "reason": "Not holding a special event"
    },
    {
     "name": "Lancing Beach Green",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Lanhydrock",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Larne",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Leavesden Country",
     "reason": "Not holding a special event"
    },
    {
@@ -2919,6 +3447,10 @@
    },
    {
     "name": "Limavady",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Limepark Playing Fields",
     "reason": "Not holding a special event"
    },
    {
@@ -2954,7 +3486,15 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Lost Shore Surf Resort",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Lough Head",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Lullingstone",
     "reason": "Not holding a special event"
    },
    {
@@ -2963,6 +3503,10 @@
    },
    {
     "name": "Lyme Park",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Lytham Hall",
     "reason": "Not holding a special event"
    },
    {
@@ -2979,6 +3523,14 @@
    },
    {
     "name": "Manor Field, Whittlesey",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Mansfield",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "March",
     "reason": "Not holding a special event"
    },
    {
@@ -3002,6 +3554,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Maryport Prom",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Medina I.O.W.",
     "reason": "Not holding a special event"
    },
@@ -3014,6 +3570,14 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Mile End",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Millom",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Minehead",
     "reason": "Not holding a special event"
    },
@@ -3023,6 +3587,14 @@
    },
    {
     "name": "Morden",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Mount Edgcumbe",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Mount Stuart",
     "reason": "Not holding a special event"
    },
    {
@@ -3042,11 +3614,19 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Newent",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Nobles",
     "reason": "Not holding a special event"
    },
    {
     "name": "Norfolk Showground Trail",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "North Farm",
     "reason": "Not holding a special event"
    },
    {
@@ -3090,7 +3670,15 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Omagh",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Oriam",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Paisley Park",
     "reason": "Not holding a special event"
    },
    {
@@ -3118,6 +3706,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Pegwell Bay",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Penallta",
     "reason": "Not holding a special event"
    },
@@ -3142,6 +3734,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Penryn Campus",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Perry Hall",
     "reason": "Not holding a special event"
    },
@@ -3158,7 +3754,15 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Plantation Forest",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Pocket",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Pomeroy Forest",
     "reason": "Not holding a special event"
    },
    {
@@ -3190,11 +3794,23 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Queensway",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Queenswood Country Park",
     "reason": "Not holding a special event"
    },
    {
     "name": "Queen’s, Belfast",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Queen’s, Glasgow",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Quince Honey Farm",
     "reason": "Not holding a special event"
    },
    {
@@ -3207,6 +3823,10 @@
    },
    {
     "name": "Riverside, Ballymoney",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Ross-on-Wye",
     "reason": "Not holding a special event"
    },
    {
@@ -3238,6 +3858,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Ruchill",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Sandall Park",
     "reason": "Not holding a special event"
    },
@@ -3251,6 +3875,10 @@
    },
    {
     "name": "Seaton",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Sence Valley Forest Park",
     "reason": "Not holding a special event"
    },
    {
@@ -3278,7 +3906,15 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Silloth Promenade",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Sixmilewater",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Sizewell",
     "reason": "Not holding a special event"
    },
    {
@@ -3295,6 +3931,10 @@
    },
    {
     "name": "South Shields",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Southall",
     "reason": "Not holding a special event"
    },
    {
@@ -3326,6 +3966,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Stannington Park",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Stewart",
     "reason": "Not holding a special event"
    },
@@ -3339,6 +3983,10 @@
    },
    {
     "name": "Stratford Park, Stroud",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Street",
     "reason": "Not holding a special event"
    },
    {
@@ -3374,6 +4022,18 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "The Demesnes",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "The Leas",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "The Lost Gardens of Heligan",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "The Old Showfield",
     "reason": "Not holding a special event"
    },
@@ -3399,6 +4059,10 @@
    },
    {
     "name": "Thorney Bay Beach",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Thornham Walks",
     "reason": "Not holding a special event"
    },
    {
@@ -3446,6 +4110,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Valentines",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Vermuyden Way",
     "reason": "Not holding a special event"
    },
@@ -3478,6 +4146,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Watergrove",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Wellholme Park",
     "reason": "Not holding a special event"
    },
@@ -3494,11 +4166,23 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Whitegate Way, Winsford",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Whitekirk Hill",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Wilton Lodge Park",
     "reason": "Not holding a special event"
    },
    {
     "name": "Windy Nook",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Withernsea Promenade",
     "reason": "Not holding a special event"
    },
    {
@@ -3519,6 +4203,10 @@
    },
    {
     "name": "Worcester",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Workington",
     "reason": "Not holding a special event"
    },
    {
@@ -3560,6 +4248,10 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Bressay",
+    "reason": "Venue unavailable"
+   },
+   {
     "name": "Carrickfergus",
     "reason": "Venue unavailable"
    },
@@ -3577,6 +4269,10 @@
    },
    {
     "name": "Ingrebourne Hill",
+    "reason": "Shortage of volunteers"
+   },
+   {
+    "name": "Mount Stuart",
     "reason": "Shortage of volunteers"
    },
    {
