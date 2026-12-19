@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T20:55:09Z",
+ "checked": "2026-12-19T09:55:57Z",
  "source": "parkrun app cancellations feed",
  "dates": {
   "2026-12-19": [
@@ -16,8 +16,16 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Clarence",
+    "reason": "Weather"
+   },
+   {
     "name": "Flegg High",
     "reason": "Shortage of volunteers"
+   },
+   {
+    "name": "Fulwell Quarry",
+    "reason": "Course unsafe or blocked"
    },
    {
     "name": "Gateshead",
@@ -40,11 +48,23 @@
     "reason": "Weather"
    },
    {
+    "name": "Nobles",
+    "reason": "Course unsafe or blocked"
+   },
+   {
     "name": "Oaklands",
     "reason": "Course unsafe or blocked"
    },
    {
     "name": "Victoria Park, Newbury",
+    "reason": "Course unsafe or blocked"
+   },
+   {
+    "name": "Withernsea Promenade",
+    "reason": "Course unsafe or blocked"
+   },
+   {
+    "name": "Worcester",
     "reason": "Course unsafe or blocked"
    }
   ],
@@ -2196,6 +2216,10 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Falls",
+    "reason": "Shortage of volunteers"
+   },
+   {
     "name": "Fire Service College",
     "reason": "Venue unavailable"
    },
@@ -4266,6 +4290,10 @@
    {
     "name": "Dover Waterfront",
     "reason": "Equipment unavailable"
+   },
+   {
+    "name": "Falls",
+    "reason": "Shortage of volunteers"
    },
    {
     "name": "Ingrebourne Hill",
