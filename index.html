@@ -199,7 +199,8 @@ const store={
 };
 const HOME={name:"Hethersett (home)",lat:52.6005,lon:1.1745};
 const LOC="Current location", LOC_MAX_AGE=30*60000;
-const CANDIDATES=25;   // nearest by straight line sent to Google for live times
+const CANDIDATES=25;   // nearest by straight line sent to Google for live times (Google allows at most 100 per request)
+const MAX_CANC=5;      // most cancelled cards shown (and sent to Google with the rest), e.g. on Christmas Day when most events are off
 const fmtDate=iso=>new Date(iso+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
 const todayIso=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`};
 
@@ -447,14 +448,14 @@ async function run(useLive){
     let cands=all.filter(e=>els.inc.checked||!e.done)
       .map(e=>{const km=hav(s.lat,s.lon,e.lat,e.lon);const est=estMin(km);return {...e,isDone:e.done,km:est.roadKm,min:est.min,estMin:est.min,live:false}})
       .sort((a,b)=>a.min-b.min);
-    {let kept=0; cands=cands.filter(c=>{const r=cmap[norm(c.name)];if(r){if(kept<10)cancRows.push({...c,canc:r.toLowerCase()});return false}kept++;return true})}
+    {let kept=0; cands=cands.filter(c=>{const r=cmap[norm(c.name)];if(r){if(kept<10&&cancRows.length<MAX_CANC)cancRows.push({...c,canc:r.toLowerCase()});return false}kept++;return true})}
     let note="", blocked=false;
     if(useLive===true&&els.key.value.trim()){const why=await takeRefresh(); liveChip(); if(why){note=why;useLive=false;blocked=true}}
     if(useLive===true&&els.key.value.trim()){
       $("summary").textContent="Getting live drive times from Google…";
       try{
         // cancelled events that would have made the list ride along in the same request (no extra cost), so their card shows a real time
-        const shortlist=cands.slice(0,CANDIDATES-cancRows.length).concat(cancRows);
+        const shortlist=cands.slice(0,Math.max(0,CANDIDATES-cancRows.length)).concat(cancRows).slice(0,CANDIDATES);
         const live=(await liveTimes(s,shortlist,early)).filter(c=>!c.canc);
         live.sort((a,b)=>a.min-b.min);
         cands=live.slice(0,10);
