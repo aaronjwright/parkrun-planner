@@ -1,73 +1,7 @@
 {
- "checked": "2026-12-19T09:55:57Z",
+ "checked": "2026-12-25T21:47:56Z",
  "source": "parkrun app cancellations feed",
  "dates": {
-  "2026-12-19": [
-   {
-    "name": "Barnstaple",
-    "reason": "Course unsafe or blocked"
-   },
-   {
-    "name": "Bolberry Down",
-    "reason": "Weather"
-   },
-   {
-    "name": "Carrickfergus",
-    "reason": "Venue unavailable"
-   },
-   {
-    "name": "Clarence",
-    "reason": "Weather"
-   },
-   {
-    "name": "Flegg High",
-    "reason": "Shortage of volunteers"
-   },
-   {
-    "name": "Fulwell Quarry",
-    "reason": "Course unsafe or blocked"
-   },
-   {
-    "name": "Gateshead",
-    "reason": "Venue unavailable"
-   },
-   {
-    "name": "Groe",
-    "reason": "Venue unavailable"
-   },
-   {
-    "name": "Hereford",
-    "reason": "Venue unavailable"
-   },
-   {
-    "name": "Llanerchaeron",
-    "reason": "Venue unavailable"
-   },
-   {
-    "name": "Nant y Pandy",
-    "reason": "Weather"
-   },
-   {
-    "name": "Nobles",
-    "reason": "Course unsafe or blocked"
-   },
-   {
-    "name": "Oaklands",
-    "reason": "Course unsafe or blocked"
-   },
-   {
-    "name": "Victoria Park, Newbury",
-    "reason": "Course unsafe or blocked"
-   },
-   {
-    "name": "Withernsea Promenade",
-    "reason": "Course unsafe or blocked"
-   },
-   {
-    "name": "Worcester",
-    "reason": "Course unsafe or blocked"
-   }
-  ],
   "2026-12-25": [
    {
     "name": "Abbey Park",
@@ -255,6 +189,10 @@
    },
    {
     "name": "Bolberry Down",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Bourne Wood",
     "reason": "Not holding a special event"
    },
    {
@@ -2108,6 +2046,10 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Armagh",
+    "reason": "Equipment unavailable"
+   },
+   {
     "name": "Battersea",
     "reason": "Venue unavailable"
    },
@@ -2168,12 +2110,20 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Clifton",
+    "reason": "Course unsafe or blocked"
+   },
+   {
     "name": "Cockington Court",
     "reason": "Venue unavailable"
    },
    {
     "name": "Colby Woodland Garden",
     "reason": "Venue unavailable"
+   },
+   {
+    "name": "Compton Abbas Airfield",
+    "reason": "Shortage of volunteers"
    },
    {
     "name": "Cyclopark",
@@ -2224,6 +2174,10 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Five Arches",
+    "reason": "Shortage of volunteers"
+   },
+   {
     "name": "Flegg High",
     "reason": "Shortage of volunteers"
    },
@@ -2234,6 +2188,10 @@
    {
     "name": "Fulbourn Hospital",
     "reason": "Shortage of volunteers"
+   },
+   {
+    "name": "Fulwell Quarry",
+    "reason": "Course unsafe or blocked"
    },
    {
     "name": "Gadebridge",
@@ -2249,6 +2207,10 @@
    },
    {
     "name": "Great Dunmow",
+    "reason": "Shortage of volunteers"
+   },
+   {
+    "name": "Greenfield Valley",
     "reason": "Shortage of volunteers"
    },
    {
@@ -2324,12 +2286,20 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Larne",
+    "reason": "Shortage of volunteers"
+   },
+   {
     "name": "Limavady",
     "reason": "Venue unavailable"
    },
    {
     "name": "Littleport",
     "reason": "Venue unavailable"
+   },
+   {
+    "name": "Lochend Woods",
+    "reason": "Course unsafe or blocked"
    },
    {
     "name": "Lullingstone",
@@ -2384,7 +2354,15 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Omagh",
+    "reason": "Venue unavailable"
+   },
+   {
     "name": "Ormeau",
+    "reason": "Venue unavailable"
+   },
+   {
+    "name": "Osterley",
     "reason": "Venue unavailable"
    },
    {
@@ -2474,6 +2452,10 @@
    {
     "name": "Thornbury",
     "reason": "Venue unavailable"
+   },
+   {
+    "name": "University of Northampton",
+    "reason": "Shortage of volunteers"
    },
    {
     "name": "Ushaw Historic House",
@@ -2707,6 +2689,10 @@
    },
    {
     "name": "Boston",
+    "reason": "Not holding a special event"
+   },
+   {
+    "name": "Bourne Wood",
     "reason": "Not holding a special event"
    },
    {
@@ -3598,10 +3584,6 @@
     "reason": "Not holding a special event"
    },
    {
-    "name": "Millom",
-    "reason": "Not holding a special event"
-   },
-   {
     "name": "Minehead",
     "reason": "Not holding a special event"
    },
@@ -3727,10 +3709,6 @@
    },
    {
     "name": "Peel",
-    "reason": "Not holding a special event"
-   },
-   {
-    "name": "Pegwell Bay",
     "reason": "Not holding a special event"
    },
    {
@@ -4142,6 +4120,10 @@
     "reason": "Not holding a special event"
    },
    {
+    "name": "Vicar Water Country Park",
+    "reason": "Not holding a special event"
+   },
+   {
     "name": "Victoria Park, Newbury",
     "reason": "Not holding a special event"
    },
@@ -4312,6 +4294,10 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Oaklands College",
+    "reason": "Shortage of volunteers"
+   },
+   {
     "name": "Oakwell Hall",
     "reason": "Venue unavailable"
    },
@@ -4322,6 +4308,10 @@
    {
     "name": "Queen’s, Glasgow",
     "reason": "Equipment unavailable"
+   },
+   {
+    "name": "Temple Newsam",
+    "reason": "Course unsafe or blocked"
    },
    {
     "name": "Wallace",
@@ -4384,6 +4374,10 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Leamington",
+    "reason": "Venue unavailable"
+   },
+   {
     "name": "Ormskirk",
     "reason": "Venue unavailable"
    }
@@ -4420,11 +4414,25 @@
     "reason": "Venue unavailable"
    },
    {
+    "name": "Croxteth Hall",
+    "reason": "Venue unavailable"
+   },
+   {
     "name": "Vale Park, Burslem",
     "reason": "Venue unavailable"
    },
    {
     "name": "Warwick Racecourse",
+    "reason": "Venue unavailable"
+   }
+  ],
+  "2027-02-20": [
+   {
+    "name": "Brickfields Park",
+    "reason": "Venue unavailable"
+   },
+   {
+    "name": "Brooklands",
     "reason": "Venue unavailable"
    }
   ]
